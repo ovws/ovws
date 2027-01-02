@@ -4,24 +4,13 @@
   <img src="assets/terminal-light.svg" width="29%" alt="OVWS">
 </picture>
 
-### 文山木公　/　Qi Wensong
+### 你好，我是文山木公。
 
-以前做 Linux 运维，日常和 Docker、Kubernetes 打交道。转行后还在管服务器，只不过现在提工单和接工单的是同一个人。
+我叫 Qi Wensong，网上常用 OVWS。以前做 Linux 运维，后来转了行，折腾电脑就成了业余爱好。
 
-平时喜欢自己搭服务，写些日常用得上的小工具。碰到重复的活儿，总忍不住先花点时间写个脚本。
+我喜欢自己搭服务，也爱写点小脚本。有时候一件事手动几分钟就能做完，我偏愿意花一晚上研究怎么让电脑自己干。
 
-### 业余项目
-
-[DropPage](https://github.com/ovws/DropPage) 是我做的一个交互实验。往下滚动，散开的磁贴会逐渐收拢，拼成一组导航。
-
-### 运维随笔
-
-这张小动画画的是 Kubernetes 滚动更新。新版本一点点接手，旧版本陆续退出，正在用服务的人几乎察觉不到。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pods-dark.svg">
-  <img width="100%" src="assets/pods-light.svg" alt="Kubernetes 滚动更新示意动画">
-</picture>
+我也喜欢夜跑。在电脑前坐了一天，晚上出去跑一会儿，换换脑子。
 
 ---
 
