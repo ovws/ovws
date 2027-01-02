@@ -1,4 +1,5 @@
 <img align="right" width="26%" src="assets/nap.svg" alt="趴在老电脑上打盹的橘猫">
+<img src="assets/ovws-pixel.svg" width="29%" alt="OVWS">
 
 ### 你好，我是文山木公。
 
