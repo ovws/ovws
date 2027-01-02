@@ -1,0 +1,32 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 80" width="368" height="80">
+  <title>OVWS</title>
+  <defs>
+    <linearGradient id="ivory" x2="0" y2="1">
+      <stop stop-color="#fffef6"/><stop offset="1" stop-color="#ede9dd"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ff884f"/><stop offset="1" stop-color="#fa6026"/>
+    </linearGradient>
+    <g id="key">
+      <rect y="4" width="64" height="67" rx="11" fill="#b5b0a4" stroke="#282826" stroke-width="2"/>
+      <rect width="64" height="63" rx="11" fill="#dedacf" stroke="#282826" stroke-width="2"/>
+      <rect x="5" y="3" width="54" height="53" rx="8" fill="url(#ivory)" stroke="#bdb9ac"/>
+    </g>
+  </defs>
+  <g transform="translate(4 4)" stroke="#242522" stroke-width="5.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#key"/>
+    <rect x="21" y="16" width="22" height="27" rx="10"/>
+    <use xlink:href="#key" x="72"/>
+    <path d="M92 16l10 27h4l10-27"/>
+    <use xlink:href="#key" x="144"/>
+    <path d="M161 16l5 27h3l7-18 7 18h3l5-27"/>
+    <use xlink:href="#key" x="216"/>
+    <path d="M258 19C252 13 238 15 238 22C238 32 259 26 259 36C259 45 244 46 237 40"/>
+    <g transform="translate(288)" stroke-width="2">
+      <rect y="4" width="72" height="67" rx="11" fill="#b13c16"/>
+      <rect width="72" height="63" rx="11" fill="#e64b15"/>
+      <rect x="5" y="3" width="62" height="53" rx="8" fill="url(#orange)" stroke="#ff9564" stroke-width="1"/>
+      <path d="M50 18v15H21m9-9-9 9 9 9" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
