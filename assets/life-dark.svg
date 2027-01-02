@@ -16,16 +16,13 @@
   <g transform="translate(81 19)">
     <g class="step a">
     <g transform="translate(-45 0)"><g transform="translate(0 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(32 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(64 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g></g>
     <text text-anchor="middle" y="55">原来的日子</text>
     </g>
@@ -34,16 +31,13 @@
 <g transform="translate(267 19)">
     <g class="step b">
     <g transform="translate(-61 0)"><g transform="translate(0 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(32 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(64 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(96 0)">
       <rect width="26" height="26" rx="6" fill="#ffbd65" fill-opacity=".12" stroke="#ffbd65" stroke-width="1.6"/>
@@ -56,20 +50,17 @@
 <g transform="translate(453 19)">
     <g class="step c">
     <g transform="translate(-61 0)"><g transform="translate(0 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(32 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(64 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(96 0)">
       <rect width="26" height="26" rx="6" fill="#65d5b8" fill-opacity=".12" stroke="#65d5b8" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#65d5b8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="13" cy="13" r="6" fill="none" stroke="#65d5b8" stroke-width="2"/><path d="M13 7a6 6 0 0 0 0 12Z" fill="#65d5b8"/>
     </g></g>
     <text text-anchor="middle" y="55">慢慢上手</text>
     </g>
@@ -78,12 +69,10 @@
 <g transform="translate(639 19)">
     <g class="step d">
     <g transform="translate(-45 0)"><g transform="translate(0 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(32 0)">
-      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
-      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".36"/>
     </g>
 <g transform="translate(64 0)">
       <rect width="26" height="26" rx="6" fill="#65d5b8" fill-opacity=".12" stroke="#65d5b8" stroke-width="1.6"/>
@@ -91,7 +80,6 @@
     </g></g>
     <text text-anchor="middle" y="55">新的日常</text>
     </g>
-    
   </g>
   </g>
 </svg>
