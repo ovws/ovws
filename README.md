@@ -6,19 +6,25 @@
 
 ### 文山木公　/　Qi Wensong
 
-以前做 Linux 运维，管过 Docker 容器和 Kubernetes 集群。现在转行了，自己的服务还在跑，平时写点自动化脚本，也维护一套自用的网络规则。
+以前做 Linux 运维，日常和 Docker、Kubernetes 打交道。转行后还在管服务器，只不过现在提工单和接工单的是同一个人。
 
-个人主页倒是写了好几版。[一个](https://github.com/ovws/homepage)能敲 `whoami`，还藏了个贪吃蛇。[另一个](https://github.com/ovws/DropPage)把常用链接做成了八块会动的磁贴。
+我给自己做过好几版首页。在[个人主页](https://github.com/ovws/homepage)里，我放了个能敲 `whoami` 的终端，还藏了个贪吃蛇小游戏。到了 [DropPage](https://github.com/ovws/DropPage)，我又把常用链接铺成八块磁贴，往下滚，它们就收拢到名字旁边。
 
 ### 仓库手记
 
-**[ovws](https://github.com/ovws/ovws/blob/master/scripts/update_dashboard.py#L53-L86)**　统计最近更新的仓库时，得先把这个仓库排除掉。否则每次定时任务提交统计图，下一次统计就会把它自己算进去。这条过滤规则有个[单元测试](https://github.com/ovws/ovws/blob/master/tests/test_update_dashboard.py)。
+**[统计最近更新的仓库，得先排除自己](https://github.com/ovws/ovws/blob/master/scripts/update_dashboard.py#L53-L86)**
 
-**[Proxy](https://github.com/ovws/Proxy/tree/64150f8e1f08cfb6c222affdb71b1c8ab639e6f1/Rule/Egern/Custom)**　Egern 规则里只写匹配条件，具体线路留在本地选。有个顺序容易写反：Gemini 的域名要先匹配 AI 规则，放在 Google 通用规则之后就晚了。
+这个仓库有个定时任务，会把最近更新的项目画成一张图，再把图提交回来。问题是，提交这张图本身就算一次更新。我在脚本里排除了 `ovws/ovws`，顺手给这个例外补了个[单元测试](https://github.com/ovws/ovws/blob/master/tests/test_update_dashboard.py)。
 
-### 明明只要 3 个副本，为什么卡在了 4 个？
+**[换条线路，不用改规则](https://github.com/ovws/Proxy/tree/64150f8e1f08cfb6c222affdb71b1c8ab639e6f1/Rule/Egern/Custom)**
 
-假设一个 Deployment 的 3 个副本都可用。现在换镜像，`maxSurge: 1`，`maxUnavailable: 0`。新 Pod 已经是 `Running`，但一直没通过就绪探针。这轮更新会停在图里的哪一步？
+我用 Egern 做分流。公开的 YAML 只管匹配域名和 IP，走哪条线路在本地选。比如 `gemini.google.com` 也属于 `google.com`，所以我把 AI 规则放在 Google 通用规则前面。这样就能单独给 Gemini 换线路。
+
+### 运维随笔 · 第四个 Pod
+
+`kubectl get pods` 的输出里，`STATUS` 是 `Running`，`READY` 却是 `0/1`。这两列并不矛盾。
+
+比如滚动更新一个有 3 个副本的 Deployment，允许临时多起 1 个，但始终要有 3 个可用。第四个 Pod 启动后一直没通过就绪探针，旧的 3 个 Pod 就都留了下来。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pods-dark.svg">
@@ -26,18 +32,20 @@
 </picture>
 
 <details>
-<summary>展开看 Deployment 控制器怎么算</summary>
+<summary>为什么更新会停在图里的第二步？</summary>
 
-停在第二步。新 Pod 占了唯一的扩容名额，却还不能算作可用副本。此时删掉任何一个旧副本，可用数都会跌到 2。
+对应的滚动更新配置是 `maxSurge: 1` 和 `maxUnavailable: 0`。
 
-[rolling.go](https://github.com/ovws/kubernetes/blob/3a669995c07068a126c7e024367528c27747d875/pkg/controller/deployment/rolling.go#L127-L129) 里算的是旧 ReplicaSet 最多能缩掉多少个副本。把上面的数代进去：
+新 Pod 已经占了那个额外名额，能接流量的却还是原来的 3 个。再起一个会超出上限，撤掉一个旧副本又会低于下限。
+
+[Deployment 控制器](https://github.com/ovws/kubernetes/blob/3a669995c07068a126c7e024367528c27747d875/pkg/controller/deployment/rolling.go#L127-L129)用下面这行代码计算旧副本最多能减少几个。
 
 ```go
 maxScaledDown := allPodsCount - minAvailable - newRSUnavailablePodCount
 //               4            - 3            - 1 = 0
 ```
 
-等新副本可用，最后一项从 1 变成 0，控制器就可以缩掉一个旧副本了。
+等新副本可用，最后一项就从 1 变成了 0。此时可以撤掉一个旧副本，腾出位置继续发布。
 
 </details>
 
