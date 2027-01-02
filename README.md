@@ -12,7 +12,7 @@
 
 ### 业余项目
 
-我给自己做过好几版主页。从简单的[浏览器起始页](https://github.com/ovws/index)，到带点终端风格的[个人站](https://github.com/ovws/homepage)，再到试着用动效做导航的 [DropPage](https://github.com/ovws/DropPage)。每次都觉得这版够用了，过一阵又有了新想法。
+[DropPage](https://github.com/ovws/DropPage) 是我做的一个交互实验。往下滚动，散开的磁贴会逐渐收拢，拼成一组导航。
 
 ### 运维随笔
 
