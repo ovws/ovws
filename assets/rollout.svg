@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="394" viewBox="0 0 1120 394">
+<title>OVWS — Kubernetes rolling update</title>
+<defs>
+<radialGradient id="bg" cx="72%" cy="43%" r="62%"><stop stop-color="#10356b"/><stop offset="1" stop-color="#080f1c"/></radialGradient>
+<linearGradient id="front" x2=".4" y2="1"><stop stop-color="#539fff"/><stop offset="1" stop-color="#1359df"/></linearGradient>
+<linearGradient id="side" x2=".4" y2="1"><stop stop-color="#175be6"/><stop offset="1" stop-color="#0a2b8f"/></linearGradient>
+<linearGradient id="lid" x2=".4" y2="1"><stop stop-color="#9ae5ff"/><stop offset="1" stop-color="#3480ff"/></linearGradient>
+<linearGradient id="metal" x2=".4" y2="1"><stop stop-color="#264c7e"/><stop offset="1" stop-color="#122547"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M80 0L0 40" stroke="#558cc7" stroke-width=".6" opacity=".32"/><circle cx="40" cy="20" r="1.4" fill="#679fd6" opacity=".45"/></pattern>
+<linearGradient id="fade"><stop stop-color="#080f1c"/><stop offset=".37" stop-color="#080f1c"/><stop offset=".61" stop-color="#080f1c" stop-opacity="0"/></linearGradient>
+<g id="rack" stroke="#5583bb" stroke-linejoin="round">
+<path d="M-84 0V16L0 58L84 16V0" fill="#081326"/>
+<path d="M-84 0L0 42V58L-84 16Z" fill="#17305a"/>
+<path d="M-84 0L0 -42L84 0L0 42Z" fill="url(#metal)" stroke="#75acf0"/>
+<path d="M-70 0L0 -35L70 0L0 35Z" stroke="#3b94ff" fill="#0a234c"/>
+<path d="M-74 12l9 4.5m4 2l4 2" stroke="#57ffcb" stroke-width="3" class="led"/>
+<path d="M31 31v7" stroke="#4174af" stroke-width="2"/>
+<path d="M36 28.5v7" stroke="#4174af" stroke-width="2"/>
+<path d="M41 26v7" stroke="#4174af" stroke-width="2"/>
+<path d="M46 23.5v7" stroke="#4174af" stroke-width="2"/>
+<path d="M51 21v7" stroke="#4174af" stroke-width="2"/>
+<path d="M56 18.5v7" stroke="#4174af" stroke-width="2"/>
+<path d="M61 16v7" stroke="#4174af" stroke-width="2"/>
+<path d="M66 13.5v7" stroke="#4174af" stroke-width="2"/>
+<path d="M71 11v7" stroke="#4174af" stroke-width="2"/>
+</g>
+<clipPath id="typing"><rect class="line" x="22" y="298" width="365" height="40"/></clipPath>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.packet{animation:route 2s linear infinite}
+.pod{animation:deploy 12s 3s infinite}
+.p1{animation-delay:6s}.p2{animation-delay:9s}
+.led{animation:blink 1.6s steps(2) infinite}
+.line,.caret{animation:type 12s steps(34,end) infinite}
+.cursor{animation:blink 1s steps(1) infinite}
+}
+@keyframes type{0%{transform:translateX(-365px)}20%,100%{transform:translateX(0)}}
+@keyframes route{to{stroke-dashoffset:-180}}
+@keyframes deploy{0%,24%,100%{transform:translateY(0)}8%{transform:translateY(-18px);opacity:.45}14%{transform:translateY(-18px);opacity:1}22%{transform:translateY(2px)}}
+@keyframes blink{50%{opacity:.25}}
+</style>
+</defs>
+<rect width="1120" height="394" fill="url(#bg)"/>
+<rect width="1120" height="394" fill="url(#grid)"/>
+<rect width="1120" height="394" fill="url(#fade)"/>
+<g fill="none" stroke-linejoin="round">
+<path d="M436 403L630 306L804 219V150" stroke="#239bcd" stroke-width="2"/><path d="M436 403L630 306L804 219V150" class="packet" stroke="#65ffdf" stroke-width="4" stroke-dasharray="18 162"/>
+<path d="M804 219L978 306L1172 403" stroke="#239bcd" stroke-width="2"/><path d="M804 219L978 306L1172 403" class="packet" stroke="#65ffdf" stroke-width="4" stroke-dasharray="18 162"/>
+<path d="M630 306L804 393L978 306" stroke="#239bcd" stroke-width="2"/><path d="M630 306L804 393L978 306" class="packet" stroke="#65ffdf" stroke-width="4" stroke-dasharray="18 162"/>
+<path d="M630 306L474 228L804 63L1150 236" stroke="#239bcd" stroke-width="2"/><path d="M630 306L474 228L804 63L1150 236" class="packet" stroke="#65ffdf" stroke-width="4" stroke-dasharray="18 162"/>
+<path d="M978 306L1136 227" stroke="#239bcd" stroke-width="2"/><path d="M978 306L1136 227" class="packet" stroke="#65ffdf" stroke-width="4" stroke-dasharray="18 162"/>
+</g>
+<g transform="translate(804 158)">
+<ellipse cy="24" rx="100" ry="48" fill="#010713" opacity=".6"/>
+<use xlink:href="#rack" y="19"/><use xlink:href="#rack"/>
+<path d="M-54 0v-62H54V0L0 27Z" fill="#3289ff" opacity=".16"/>
+<g class="pod p0">
+<path d="M0 -14L-54 -41V-90L0 -63Z" fill="url(#front)" stroke="#78c9ff"/>
+<path d="M0 -14L54 -41V-90L0 -63Z" fill="url(#side)" stroke="#75beff"/>
+<path d="M0 -63L-54 -90L0 -117L54 -90Z" fill="url(#lid)" stroke="#c3edff" stroke-width="1.6"/>
+<path d="M-42 -90L0 -111L42 -90L0 -69Z" fill="none" stroke="#c7efff" opacity=".6"/>
+<path d="M8 -60v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M14 -63v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M20 -66v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M26 -69v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M32 -72v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M38 -75v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M44 -78v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<g transform="translate(-27 -52) skewY(26.565)" fill="none" stroke="white" stroke-width="2.4">
+<circle r="11"/><circle r="2"/><path d="M0 -2V-15" transform="rotate(0)"/>
+<path d="M0 -2V-15" transform="rotate(51.42857142857143)"/>
+<path d="M0 -2V-15" transform="rotate(102.85714285714286)"/>
+<path d="M0 -2V-15" transform="rotate(154.28571428571428)"/>
+<path d="M0 -2V-15" transform="rotate(205.71428571428572)"/>
+<path d="M0 -2V-15" transform="rotate(257.14285714285717)"/>
+<path d="M0 -2V-15" transform="rotate(308.57142857142856)"/>
+</g></g></g><g transform="translate(630 259)">
+<ellipse cy="24" rx="100" ry="48" fill="#010713" opacity=".6"/>
+<use xlink:href="#rack" y="19"/><use xlink:href="#rack"/>
+<path d="M-54 0v-62H54V0L0 27Z" fill="#3289ff" opacity=".16"/>
+<g class="pod p1">
+<path d="M0 -14L-54 -41V-90L0 -63Z" fill="url(#front)" stroke="#78c9ff"/>
+<path d="M0 -14L54 -41V-90L0 -63Z" fill="url(#side)" stroke="#75beff"/>
+<path d="M0 -63L-54 -90L0 -117L54 -90Z" fill="url(#lid)" stroke="#c3edff" stroke-width="1.6"/>
+<path d="M-42 -90L0 -111L42 -90L0 -69Z" fill="none" stroke="#c7efff" opacity=".6"/>
+<path d="M8 -60v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M14 -63v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M20 -66v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M26 -69v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M32 -72v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M38 -75v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M44 -78v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<g transform="translate(-27 -52) skewY(26.565)" fill="none" stroke="white" stroke-width="2.4">
+<circle r="11"/><circle r="2"/><path d="M0 -2V-15" transform="rotate(0)"/>
+<path d="M0 -2V-15" transform="rotate(51.42857142857143)"/>
+<path d="M0 -2V-15" transform="rotate(102.85714285714286)"/>
+<path d="M0 -2V-15" transform="rotate(154.28571428571428)"/>
+<path d="M0 -2V-15" transform="rotate(205.71428571428572)"/>
+<path d="M0 -2V-15" transform="rotate(257.14285714285717)"/>
+<path d="M0 -2V-15" transform="rotate(308.57142857142856)"/>
+</g></g></g><g transform="translate(978 259)">
+<ellipse cy="24" rx="100" ry="48" fill="#010713" opacity=".6"/>
+<use xlink:href="#rack" y="19"/><use xlink:href="#rack"/>
+<path d="M-54 0v-62H54V0L0 27Z" fill="#3289ff" opacity=".16"/>
+<g class="pod p2">
+<path d="M0 -14L-54 -41V-90L0 -63Z" fill="url(#front)" stroke="#78c9ff"/>
+<path d="M0 -14L54 -41V-90L0 -63Z" fill="url(#side)" stroke="#75beff"/>
+<path d="M0 -63L-54 -90L0 -117L54 -90Z" fill="url(#lid)" stroke="#c3edff" stroke-width="1.6"/>
+<path d="M-42 -90L0 -111L42 -90L0 -69Z" fill="none" stroke="#c7efff" opacity=".6"/>
+<path d="M8 -60v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M14 -63v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M20 -66v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M26 -69v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M32 -72v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M38 -75v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<path d="M44 -78v34" stroke="#87dfff" stroke-width="2" opacity=".55"/>
+<g transform="translate(-27 -52) skewY(26.565)" fill="none" stroke="white" stroke-width="2.4">
+<circle r="11"/><circle r="2"/><path d="M0 -2V-15" transform="rotate(0)"/>
+<path d="M0 -2V-15" transform="rotate(51.42857142857143)"/>
+<path d="M0 -2V-15" transform="rotate(102.85714285714286)"/>
+<path d="M0 -2V-15" transform="rotate(154.28571428571428)"/>
+<path d="M0 -2V-15" transform="rotate(205.71428571428572)"/>
+<path d="M0 -2V-15" transform="rotate(257.14285714285717)"/>
+<path d="M0 -2V-15" transform="rotate(308.57142857142856)"/>
+</g></g></g>
+<g transform="translate(804 219)"><path d="M-17 0L0 -9L17 0L0 9Z" fill="#103669" stroke="#67ffdb"/><path d="M-9 0L0 -5L9 0L0 5Z" fill="#67ffdb"/></g>
+<g transform="translate(50 0)" font-family="monospace">
+<text y="77" fill="#72ffda" font-size="18" letter-spacing="3">QI WENSONG</text>
+<g transform="translate(1 111)" fill="none" stroke="#f2f7ff" stroke-width="19">
+<rect x="10" y="10" width="68" height="76" rx="29"/>
+<path d="M102 1L130 86H148L176 1M198 1L215 86H226L249 24L272 86H283L300 1M393 10H342Q321 10 321 29Q321 48 342 48H369Q390 48 390 67Q390 86 369 86H318"/>
+</g>
+<text y="255" fill="#bbd2f4" font-size="21">Linux · Docker · Kubernetes</text>
+<text y="326" fill="#f0f6ff" font-size="17.5"><tspan fill="#72ffda">$</tspan></text>
+<text x="22" y="326" fill="#f0f6ff" font-size="17.5" textLength="365" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">kubectl rollout restart deploy/web</text>
+<g class="caret"><rect class="cursor" x="390" y="310" width="9" height="19" fill="#72ffda"/></g>
+</g></svg>
