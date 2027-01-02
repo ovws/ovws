@@ -4,23 +4,42 @@
   <img src="assets/terminal-light.svg" width="29%" alt="OVWS">
 </picture>
 
-### 你好，我是文山木公。
+### 文山木公　/　Qi Wensong
 
-以前做系统运维，日常跟 Linux、Docker 和 Kubernetes 打交道。转行以后，还是喜欢自己搭服务，偶尔也给自己写点工具。
+以前做 Linux 运维，管过 Docker 容器和 Kubernetes 集群。现在转行了，自己的服务还在跑，平时写点自动化脚本，也维护一套自用的网络规则。
 
-最近想把整理图片这件事交给脚本。第一道题就挺有意思：`16` 和 `16款` 得分到两个目录。分完还得逐个核对 SHA-256，确认文件完好，原图留在原处。
+个人主页倒是写了好几版。[一个](https://github.com/ovws/homepage)能敲 `whoami`，还藏了个贪吃蛇。[另一个](https://github.com/ovws/DropPage)把常用链接做成了八块会动的磁贴。
 
-### 我的技术书签
+### 仓库手记
 
-- **Kubernetes**　一次滚动更新，新旧副本怎么交替？我把入口留在 [Deployment 控制器](https://github.com/ovws/kubernetes/blob/main/pkg/controller/deployment/rolling.go)。至于 Pod 落在哪台机器上，接着看[调度器](https://github.com/ovws/kubernetes/blob/main/pkg/scheduler/scheduler.go)。
-- **Docker**　两份很短的 Compose 示例，分别看 [Nginx 怎么挂载配置和证书](https://github.com/ovws/dockerfiles/blob/master/nginx/docker-compose.yml)，以及 [Redis 怎么设置快照](https://github.com/ovws/dockerfiles/blob/master/redis/docker-compose.yml)。
-- **网络**　我平时用的分流规则、DNS 配置和图标，都收在 [Proxy](https://github.com/ovws/Proxy) 里。
+**[ovws](https://github.com/ovws/ovws/blob/master/scripts/update_dashboard.py#L53-L86)**　统计最近更新的仓库时，得先把这个仓库排除掉。否则每次定时任务提交统计图，下一次统计就会把它自己算进去。这条过滤规则有个[单元测试](https://github.com/ovws/ovws/blob/master/tests/test_update_dashboard.py)。
 
-### 我给自己做过几个首页
+**[Proxy](https://github.com/ovws/Proxy/tree/64150f8e1f08cfb6c222affdb71b1c8ab639e6f1/Rule/Egern/Custom)**　Egern 规则里只写匹配条件，具体线路留在本地选。有个顺序容易写反：Gemini 的域名要先匹配 AI 规则，放在 Google 通用规则之后就晚了。
 
-有一版很简单，打开浏览器就能找到[常用链接](https://github.com/ovws/index)。[另一版](https://github.com/ovws/homepage)里藏了个能敲 `whoami` 的终端，还有个贪吃蛇小游戏。[DropPage](https://github.com/ovws/DropPage) 则把入口做成八块磁贴，往下滚，它们就收拢到名字周围。
+### 明明只要 3 个副本，为什么卡在了 4 个？
 
-现在连 GitHub 这页也改了好几遍。
+假设一个 Deployment 的 3 个副本都可用。现在换镜像，`maxSurge: 1`，`maxUnavailable: 0`。新 Pod 已经是 `Running`，但一直没通过就绪探针。这轮更新会停在图里的哪一步？
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pods-dark.svg">
+  <img width="100%" src="assets/pods-light.svg" alt="从左到右：三个旧副本；新增一个未就绪副本；新副本可用；缩掉一个旧副本。">
+</picture>
+
+<details>
+<summary>展开看 Deployment 控制器怎么算</summary>
+
+停在第二步。新 Pod 占了唯一的扩容名额，却还不能算作可用副本。此时删掉任何一个旧副本，可用数都会跌到 2。
+
+[rolling.go](https://github.com/ovws/kubernetes/blob/3a669995c07068a126c7e024367528c27747d875/pkg/controller/deployment/rolling.go#L127-L129) 里算的是旧 ReplicaSet 最多能缩掉多少个副本。把上面的数代进去：
+
+```go
+maxScaledDown := allPodsCount - minAvailable - newRSUnavailablePodCount
+//               4            - 3            - 1 = 0
+```
+
+等新副本可用，最后一项从 1 变成 0，控制器就可以缩掉一个旧副本了。
+
+</details>
 
 ---
 

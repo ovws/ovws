@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="96" viewBox="0 0 720 96">
+  <title>First rollout step: three old replicas, then a fourth starting, available, and finally the first old replica removed</title>
+  <style>
+    .spinner { transform-origin: 13px 13px }
+    @media (prefers-reduced-motion:no-preference) {
+      .spinner { animation: spin 1.6s linear infinite }
+      .step { animation: focus 8s infinite }
+      .b { animation-delay: -6s }
+      .c { animation-delay: -4s }
+      .d { animation-delay: -2s }
+    }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes focus { 0%,20% { opacity: 1 } 25%,95% { opacity: .58 } }
+  </style>
+  <g font-family="monospace" font-size="16" fill="#c9d5df">
+  <g transform="translate(81 19)">
+    <g class="step a">
+    <g transform="translate(-45 0)"><g transform="translate(0 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(32 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(64 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g></g>
+    <text text-anchor="middle" y="55">3 old</text>
+    </g>
+    <path d="M79 13h26l-6-6m6 6-6 6" fill="none" stroke="#9caec1" stroke-width="1.6"/>
+  </g>
+<g transform="translate(267 19)">
+    <g class="step b">
+    <g transform="translate(-61 0)"><g transform="translate(0 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(32 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(64 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(96 0)">
+      <rect width="26" height="26" rx="6" fill="#ffbd65" fill-opacity=".12" stroke="#ffbd65" stroke-width="1.6"/>
+      <circle cx="13" cy="13" r="6" fill="none" stroke="#ffbd65" stroke-width="2.5" stroke-dasharray="26 12" class="spinner"/>
+    </g></g>
+    <text text-anchor="middle" y="55">3 old + 1 wait</text>
+    </g>
+    <path d="M79 13h26l-6-6m6 6-6 6" fill="none" stroke="#9caec1" stroke-width="1.6"/>
+  </g>
+<g transform="translate(453 19)">
+    <g class="step c">
+    <g transform="translate(-61 0)"><g transform="translate(0 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(32 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(64 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(96 0)">
+      <rect width="26" height="26" rx="6" fill="#65d5b8" fill-opacity=".12" stroke="#65d5b8" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#65d5b8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g></g>
+    <text text-anchor="middle" y="55">3 old + 1 new</text>
+    </g>
+    <path d="M79 13h26l-6-6m6 6-6 6" fill="none" stroke="#9caec1" stroke-width="1.6"/>
+  </g>
+<g transform="translate(639 19)">
+    <g class="step d">
+    <g transform="translate(-45 0)"><g transform="translate(0 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(32 0)">
+      <rect width="26" height="26" rx="6" fill="#9caec1" fill-opacity=".12" stroke="#9caec1" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#9caec1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+<g transform="translate(64 0)">
+      <rect width="26" height="26" rx="6" fill="#65d5b8" fill-opacity=".12" stroke="#65d5b8" stroke-width="1.6"/>
+      <path d="M7 13l4 4 8-9" stroke="#65d5b8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g></g>
+    <text text-anchor="middle" y="55">2 old + 1 new</text>
+    </g>
+    
+  </g>
+  </g>
+</svg>
