@@ -1,21 +1,13 @@
-<img src="assets/rollout.svg" width="100%" alt="OVWS · Qi Wensong — Linux / Docker / Kubernetes，三个节点依次滚动更新">
+<img align="right" width="26%" src="assets/nap.svg" alt="趴在老电脑上打盹的橘猫">
 
-### 文山木公　·　Qi Wensong
+### 你好，我是文山木公。
 
-以前做系统运维，日常跟 Linux、Docker 和 Kubernetes 打交道。现在还会给自己搭服务，折腾网络和自动化。
+以前做系统运维，整天跟 Linux、Docker 和 Kubernetes 打交道。后来转了行，还是喜欢给自己搭服务、折腾网络。
 
-[**Kubernetes**](https://github.com/ovws/kubernetes) 源码镜像　 /　 [**Dockerfiles**](https://github.com/ovws/dockerfiles) 容器构建示例　 /　 [**Proxy**](https://github.com/ovws/Proxy) 自用分流与 DNS 配置
+我给自己做过[一个放常用链接的起始页](https://github.com/ovws/index)。后来又做了[一个带贪吃蛇的](https://github.com/ovws/homepage)，还有[一个能把磁贴收起来的](https://github.com/ovws/DropPage)。
 
-<details>
-<summary>公开仓库统计</summary>
+现在连 GitHub 这页也改了好几遍。
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
-  <img alt="公开仓库统计，不含 Fork" src="assets/dashboard-light.svg" width="100%">
-</picture>
+*無法改變現狀，那就享受當下。*
 
-</details>
-
----
-
-[Telegram](https://t.me/woccn) · [X](https://twitter.com/wensqi)
+[鏡花水月](https://blog.loser.dev/)　·　[Telegram](https://t.me/woccn)　·　[X](https://twitter.com/wensqi)　·　[Email](mailto:work@qiwensong.com)
